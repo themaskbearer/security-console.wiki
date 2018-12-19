@@ -10,3 +10,4 @@ Home Screen
   - Show grid of sensors, can use icons for types (doors, motion, etc.)
 
 Settings page?
+- change server
