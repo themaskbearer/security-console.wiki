@@ -9,5 +9,10 @@ Home Screen
 - Show system status below this
   - Show grid of sensors, can use icons for types (doors, motion, etc.)
 
+Server Config page
+- Configure Home vs Away sensors
+- Door chime
+- Warning timeout
+
 Settings page?
 - change server
